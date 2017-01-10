@@ -1,5 +1,3 @@
-# Overview 
-
 Blockade's Analyst Toolbench attempts to simplify the process of uploading indicators to the Blockade cloud node. It does this by providing analysts with a set of tools that pre-screen, clean-up and cache indicators as they are sent out. All of these processes are abstracted away from the analyst and ensure that their only focus is being able to contribute indicators in a timely manner. 
 
 # Indicator Storage
